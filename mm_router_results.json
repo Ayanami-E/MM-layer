@@ -1,0 +1,258 @@
+[
+  {
+    "index": 1,
+    "doc_type": "markdown",
+    "page": null,
+    "image_path": "image1",
+    "paragraphs": [
+      "场景描述：酒店大堂礼宾部",
+      "摄影技法特征：严格的水平和垂直对称，人物和“CONCIERGE”标志居中，营造出舞台剧般的秩序感。"
+    ],
+    "type": "photo",
+    "caption": "图1：酒店大堂礼宾部",
+    "cross_page": false,
+    "missing_image": true
+  },
+  {
+    "index": 2,
+    "doc_type": "markdown",
+    "page": null,
+    "image_path": "image2",
+    "paragraphs": [
+      "场景描述：酒店入口外观（1930年代）",
+      "摄影技法特征：建筑主体完全居中，左右两侧对称，强调建筑的宏伟与仪式感。"
+    ],
+    "type": "photo",
+    "caption": "图2：酒店入口外观（1930年代）",
+    "cross_page": false,
+    "missing_image": true
+  },
+  {
+    "index": 3,
+    "doc_type": "markdown",
+    "page": null,
+    "image_path": "image3",
+    "paragraphs": [
+      "场景描述：酒店外观（1968年代）",
+      "摄影技法特征：建筑立面完全居中，背景的山峦和前景的平台也保持对称，但整体色调的沉闷暗示了衰败。"
+    ],
+    "type": "photo",
+    "caption": "图3：酒店外观（1968年代）",
+    "cross_page": false,
+    "missing_image": true
+  },
+  {
+    "index": 4,
+    "doc_type": "markdown",
+    "page": null,
+    "image_path": "https://www.digitaling.com/articles/12370.html",
+    "paragraphs": [
+      "*   **斯坦利·库布里克（Stanley Kubrick）：** 在《2001太空漫游》（*2001: A Space Odyssey*）和《发条橙》（*A Clockwork Orange*）中，库布里克利用对称构图来表现**人类在巨大系统或权力面前的渺小与被控制**。例如，《2001太空漫游》中宇航员在飞船走廊中行走的镜头，走廊的线条严格对称，强化了空间的无限延伸和人物的孤独感 [^5]。\n*   **张艺谋：** 在《英雄》等古装电影中，对称构图被用来展现**中国古典美学的庄重与宏大**，强调宫殿的威严和帝王的权力 [^6]。",
+      "*图4：库布里克电影中的对称构图。与安德森的“平面”感不同，库布里克的对称往往伴随着深远的景深，营造出压抑的透视感。*"
+    ],
+    "type": "photo",
+    "caption": "**图4：库布里克电影中的对称构图示例**",
+    "cross_page": false,
+    "missing_image": false
+  },
+  {
+    "index": 5,
+    "doc_type": "markdown",
+    "page": null,
+    "image_path": "https://www.digitaling.com/articles/12370.html",
+    "paragraphs": [
+      "*   **《爱乐之城》（*La La Land*）：** 使用高饱和度的**原色**（红、黄、蓝）来表现梦想和激情，致敬好莱坞黄金时代的歌舞片，同时通过色彩的逐渐**褪去**来暗示梦想与现实的冲突 [^10]。\n*   **《小丑》（*Joker*）：** 采用**阴郁的绿色和黄色**作为主色调，营造出一种病态、压抑的城市氛围，与主角的心理状态相呼应 [^11]。",
+      "*图5：韦斯·安德森电影中的色彩情绪板。展示了高饱和度色彩如何被用于构建独特的视觉世界。*"
+    ],
+    "type": "photo",
+    "caption": "**图5：电影色彩情绪板对比图**",
+    "cross_page": false,
+    "missing_image": false
+  },
+  {
+    "index": 6,
+    "doc_type": "markdown",
+    "page": null,
+    "image_path": "https://www.archdaily.cn/cn/980324/zhuang-shi-pai-yi-zhu-fa-xian-fa-ming-he-shi-shang-yin-fa-de-ge-ming",
+    "paragraphs": [
+      "*   **当代应用：** 装饰艺术的简洁几何线条和垂直感，在当代摩天大楼和高端室内设计中得以复兴。例如，许多现代豪华酒店和公寓大堂仍采用大理石、黄铜饰面和放射状图案，以营造**复古的奢华感**和**秩序感**。\n    *   **案例：** 纽约的**克莱斯勒大厦**（Chrysler Building）是装饰艺术的经典代表 [^13]。当代设计中，如**上海和平饭店**的翻新和许多**现代精品酒店**的室内设计，都大量借鉴了Art Deco的几何图案和金属光泽。",
+      "*图6：装饰艺术风格中标志性的放射状和几何图案，常见于建筑入口和室内装饰。*"
+    ],
+    "type": "photo",
+    "caption": "**图6：装饰艺术风格的几何图案与当代应用**",
+    "cross_page": false,
+    "missing_image": false
+  },
+  {
+    "index": 7,
+    "doc_type": "markdown",
+    "page": null,
+    "image_path": "https://zh-cn.spotblue.com/wiki/art-nouveau-buildings/",
+    "paragraphs": [
+      "*   **当代应用：** 新艺术运动的**流动性**和**自然形态**为当代建筑提供了新的灵感，尤其是在追求**生态化**和**非线性设计**的建筑中。\n    *   **案例：** 西班牙建筑师**安东尼·高迪**（Antoni Gaudí）的建筑（如巴特罗之家）是新艺术运动的典范 [^15]。当代建筑师如**扎哈·哈迪德**（Zaha Hadid）的作品，虽然是参数化设计，但其流动的、有机的线条和形态，与新艺术运动对自然形态的追求有着精神上的共通之处。",
+      "*图7：新艺术运动建筑中常见的花卉、藤蔓等有机装饰元素，为当代生态建筑提供了灵感。*"
+    ],
+    "type": "photo",
+    "caption": "**图7：新艺术运动风格的有机线条与当代应用**",
+    "cross_page": false,
+    "missing_image": false
+  },
+  {
+    "index": 8,
+    "doc_type": "markdown",
+    "page": null,
+    "image_path": "https://www.digitaling.com/articles/12370.html",
+    "paragraphs": [
+      "为了更清晰地展示电影的视觉特征和其在设计中的应用，本报告整合了以下图表：",
+      "*图8：色彩与情绪关联图。展示了电影中不同色调（如粉色、红色、灰色）所代表的情绪和叙事功能。*"
+    ],
+    "type": "datachart",
+    "caption": "**图8：电影《布达佩斯大饭店》的色彩与情绪关联图**",
+    "cross_page": false,
+    "missing_image": false
+  },
+  {
+    "index": 9,
+    "doc_type": "markdown",
+    "page": null,
+    "image_path": "https://zhuanlan.zhihu.com/p/42039596",
+    "paragraphs": [
+      "*图8：色彩与情绪关联图。展示了电影中不同色调（如粉色、红色、灰色）所代表的情绪和叙事功能。*",
+      "*图9：构图对比图。直观展示了对称构图带来的稳定、秩序感与非对称构图的动态、变化感之间的差异。*"
+    ],
+    "type": "datachart",
+    "caption": "**图9：对称构图与非对称构图的视觉效果对比**",
+    "cross_page": false,
+    "missing_image": false
+  },
+  {
+    "index": 10,
+    "doc_type": "markdown",
+    "page": null,
+    "image_path": "",
+    "paragraphs": [
+      "**图10：装饰艺术与新艺术运动建筑元素对比表**\n| 元素特征 | 装饰艺术（Art Deco） | 新艺术运动（Art Nouveau） |\n| :--- | :--- | :--- |\n| **线条** | 几何、直线、锯齿状 | 有机、曲线、藤蔓状 |\n| **主题** | 机械、速度、现代文明 | 自然、花卉、女性形象 |\n| **材料** | 铬、不锈钢、大理石 | 铸铁、玻璃、马赛克 |\n| **代表作** | 帝国大厦、克莱斯勒大厦 | 巴特罗之家、塔塞尔公馆 |\n*表1：装饰艺术与新艺术运动建筑元素对比。*"
+    ],
+    "type": "ocrchart",
+    "caption": "图10：装饰艺术与新艺术运动建筑元素对比表",
+    "cross_page": false,
+    "missing_image": false
+  },
+  {
+    "index": 11,
+    "doc_type": "pdf",
+    "page": 2,
+    "image_path": "split_output_final\\example\\page2_img1.png",
+    "paragraphs": [
+      "梅塔特隆立方体 是神圣几何中最复杂的符号之一。它由“生命之果”符号衍生而来，包含了所有\n五个柏拉图立体（正四面体、立方体、正八面体、正十二面体、正二十面体），这些立体被古希腊\n哲学家柏拉图视为构成宇宙基本元素的几何基础。因此，梅塔特隆立方体被认为是宇宙创造\n的“容器”或“蓝图”，象征着神圣能量从统一的源头流向所有被造物的过程 [2]。"
+    ],
+    "type": "photo",
+    "caption": "梅塔特隆立方体 是神圣几何中最复杂的符号之一。它由“生命之果”符号衍生而来，包含了所有\n五个柏拉图立体（正四面体、立方体",
+    "cross_page": false,
+    "missing_image": false
+  },
+  {
+    "index": 12,
+    "doc_type": "pdf",
+    "page": 3,
+    "image_path": "split_output_final\\example\\merged_page2_img0.png",
+    "paragraphs": [
+      ""
+    ],
+    "type": "photo",
+    "caption": "",
+    "cross_page": true,
+    "missing_image": false
+  },
+  {
+    "index": 13,
+    "doc_type": "pdf",
+    "page": 4,
+    "image_path": "split_output_final\\example\\merged_page3_img0.png",
+    "paragraphs": [
+      ""
+    ],
+    "type": "photo",
+    "caption": "",
+    "cross_page": true,
+    "missing_image": false
+  },
+  {
+    "index": 14,
+    "doc_type": "pdf",
+    "page": 2,
+    "image_path": "",
+    "paragraphs": [
+      "Table 1: “月”在《周易》中的三层衍生结构\n衍生层次\n核心概念\n文本证据/系统\n哲学意涵\nI. 宇宙论起源\n太阴 (Great Yin)\n\"日月为易\" (许慎, 说文\n解字)\n“易”原理的基础；阴\n阳极性。\nII. 历法应用\n精确时间标记\n\"月几望\" (小畜、归\n妹、中孚爻辞)\n将天文观察融入占卜；\n古代阴阳合历的基础。\nIII. 道德衍生\n极端的警示\n\"君子征凶\" (小畜, 上\n九)\n中庸原则；达到顶峰的\n危险；及时退避。\n来源: 作者基于《周易》"
+    ],
+    "type": "ocrchart",
+    "caption": "Table 1: “月”在《周易》中的三层衍生结构",
+    "cross_page": false,
+    "missing_image": false
+  },
+  {
+    "index": 15,
+    "doc_type": "pdf",
+    "page": 3,
+    "image_path": "split_output_final\\example2\\merged_page2_img0.png",
+    "paragraphs": [
+      ""
+    ],
+    "type": "photo",
+    "caption": "",
+    "cross_page": true,
+    "missing_image": false
+  },
+  {
+    "index": 16,
+    "doc_type": "pdf",
+    "page": 3,
+    "image_path": "",
+    "paragraphs": [
+      "Table 2: “月几望”在《周易》卦爻辞中的比较分析\n卦名\n爻辞\n语境含义\n道德启示\n结果\n䷈ 小畜 (上九)\n月几望，君子征\n凶。\n积累达到顶峰；\n进一步行动即为\n过度。\n警示： 在潜力最\n大时避免行动。\n凶 \n(Inauspicious)\n䷵ 归妹 (上六)\n月几望，吉。\n婚姻及时，恰在\n周期顶峰之前。\n及时： 行动与自\n然周期保持一致\n是恰当的。\n吉 (Auspicious)\n䷼ 中孚 (上六)\n月几望，马匹\n亡，无咎。\n诚信达到顶峰；\n轻微损失不可避\n免但无碍大局。\n中庸： 只要核心\n美德（诚信）得\n以保持，轻微挫\n折可接受。\n无咎 (No Blame)\n来源: 《周易》爻"
+    ],
+    "type": "ocrchart",
+    "caption": "Table 2: “月几望”在《周易》卦爻辞中的比较分析",
+    "cross_page": false,
+    "missing_image": false
+  },
+  {
+    "index": 17,
+    "doc_type": "pdf",
+    "page": 4,
+    "image_path": "split_output_final\\example2\\page4_img1.png",
+    "paragraphs": [
+      "图 2: 十二辟卦与年度周期"
+    ],
+    "type": "photo",
+    "caption": "图 2: 十二辟卦与年度周期",
+    "cross_page": false,
+    "missing_image": false
+  },
+  {
+    "index": 18,
+    "doc_type": "pdf",
+    "page": 5,
+    "image_path": "",
+    "paragraphs": [
+      "Table 3: “月”概念的系统性总结\n系统\n“月”的主要功能\n对应卦象/符号\n关键原则\n宇宙论\n太阴符号\n坎卦 (Kǎn)\n阴阳极性\n历法\n月度时间标记\n爻辞 (月几望)\n天文精确性\n政治\n季节周期\n十二辟卦\n循环治理\n来源: 经典文本与学术"
+    ],
+    "type": "ocrchart",
+    "caption": "Table 3: “月”概念的系统性总结",
+    "cross_page": false,
+    "missing_image": false
+  },
+  {
+    "index": 19,
+    "doc_type": "pdf",
+    "page": 5,
+    "image_path": "split_output_final\\example2\\page5_img1.png",
+    "paragraphs": [
+      "图 3: “月”概念在《周易》中的哲学轨迹"
+    ],
+    "type": "photo",
+    "caption": "图 3: “月”概念在《周易》中的哲学轨迹",
+    "cross_page": false,
+    "missing_image": false
+  }
+]

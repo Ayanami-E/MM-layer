@@ -1,0 +1,15 @@
+总的来说
+MM层一共分为五层实现
+第一层是分割  分割图片和内容
+也就是mmrouter，这个测试了一下目前pdf和md都能支持，最好还是用md，这个pdf没有md结构那么分明。
+功能是拆分图片到文件夹split_output_final里 ，图片路径和文字到mm_router_results里。
+第二层是router 指导文字配内容去到对应的层数
+也就是mmrouter2，这个有三个原则，第一个是rule，也就是手动指定，第二个是clip第三个是gpt。
+后两者都在clip_classifer,默认先测clip如果不行在是gpt如果都不行就是基于rule。
+以下的都还是空架子
+第三层就是对应的四层不同的审判层
+router3链接engine的每一层。然后return结果
+第四层是每个审判层的结算
+judge跟router4——judge算权重
+第五层是final score的汇总
+算总体权重
